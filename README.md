@@ -17,6 +17,5 @@ Open to
 
 Contact
 - Email: emjayfactor@gmail.com
-- LinkedIn: [Profile](https://www.linkedin.com/in/emjay-factor-6b01ab209/)
 
 Thanks for stopping by, feel free to look through my repositories and reach out!
